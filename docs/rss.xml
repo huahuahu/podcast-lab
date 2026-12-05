@@ -10,7 +10,7 @@
     <language>zh-cn</language>
     <copyright>Copyright 2026 Podcast Lab</copyright>
     <description>Podcast Lab 把英文视频、播客和长谈节目整理成适合中文听众订阅的播客 feed。相关话题涵盖大公司职场政治、国际关系和地缘政治等。</description>
-    <lastBuildDate>Thu, 26 Nov 2026 08:57:20 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:34:11 +0800</lastBuildDate>
     <generator>Codex</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
@@ -36,6 +36,21 @@
       <itunes:name>Podcast Lab</itunes:name>
       <itunes:email>placeholder@example.com</itunes:email>
     </itunes:owner>
+
+    <item>
+      <title>EP84 · 张国刚：论中古之士大夫风范 · 完整五部分中文原声</title>
+      <link>https://github.com/huahuahu/podcast-lab/releases/tag/v0.85.0-zhang-guogang-zhonggu-shidafu</link>
+      <guid isPermaLink="false">zhang-guogang-zhonggu-shidafu</guid>
+      <pubDate>Sat, 05 Dec 2026 18:34:11 +0800</pubDate>
+      <description>张国刚从《颜氏家训》中的士大夫风操出发，讨论礼经、礼容与中古家学门风的关系。他以秦汉礼法重建、经学家法的演变、士族婚姻和唐代社会变化为线索，提出礼法由士族家庭向更广社会传播的解释，并简述佛教的作用，回应宋明理学的历史根源问题。本期完整保留指定视频全部五部分中文原声。 非官方原声音频整理，保留指定视频全部5P中文原声，不翻译、不TTS、不摘要删减；未取得或声称原节目授权/背书。历史解释及评价为讲者观点，不作为整理者的事实背书。未全片人工听校；章节由本机离线转录辅助整理，时间为原音时间，存在转录/对齐误差。 讲者：张国刚（源标题标注清华大学）；上传者：゚端木樽者（B站个人账号，不视作清华官方）。平台发布日期：2026-12-04 11:05北京时间，非录制日期。https://www.bilibili.com/video/BV161s86nEzT/</description>
+      <enclosure url="https://github.com/huahuahu/podcast-lab/releases/download/v0.85.0-zhang-guogang-zhonggu-shidafu/podcast_original.mp3" length="121703391" type="audio/mpeg"/>
+      <itunes:image href="https://huahuahu.github.io/podcast-lab/assets/covers/zhang-guogang-zhonggu-shidafu.png"/>
+      <podcast:chapters url="https://huahuahu.github.io/podcast-lab/assets/chapters/zhang-guogang-zhonggu-shidafu.json" type="application/json+chapters"/>
+      <category>Society &amp; Culture</category>
+      <itunes:author>张国刚 · 非官方中文原声整理</itunes:author>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1:41:25</itunes:duration>
+    </item>
 
     <item>
       <title>EP83 · Pragmatic Engineer · Anthropic 在2026年如何构建软件：对谈Katelyn Lesse · 完整中文双人版</title>
