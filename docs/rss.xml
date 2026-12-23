@@ -10,7 +10,7 @@
     <language>zh-cn</language>
     <copyright>Copyright 2026 Podcast Lab</copyright>
     <description>Podcast Lab 把英文视频、播客和长谈节目整理成适合中文听众订阅的播客 feed。相关话题涵盖大公司职场政治、国际关系和地缘政治等。</description>
-    <lastBuildDate>Wed, 23 Dec 2026 19:28:41 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:39:11 +0800</lastBuildDate>
     <generator>Codex</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
@@ -36,6 +36,21 @@
       <itunes:name>Podcast Lab</itunes:name>
       <itunes:email>placeholder@example.com</itunes:email>
     </itunes:owner>
+
+    <item>
+      <title>EP86 · Soft Skills Engineering #542 · 想念与人协作；公司衰退时如何争取高级头衔 · 完整中文双人版</title>
+      <link>https://github.com/huahuahu/podcast-lab/releases/tag/v0.87.0-sse-542</link>
+      <guid isPermaLink="false">sse-542</guid>
+      <pubDate>Wed, 23 Dec 2026 19:39:11 +0800</pubDate>
+      <description>原本喜爱与人沟通协调产品的工程师，面对AI文字墙与机器人该如何找回人的参与？公司财务困难，如何在不要求加薪、不急着离开的情况下争取高级工程师头衔？完整保留开场、支持者致谢、两封来信全部讨论与收尾，非摘要。完整非官方AI中文双人版，不代表原节目或主持人授权或认可。Dave使用云希、Jamison使用云扬，均为固定通用中文男声，非声音克隆。角色按语义推断，未做声纹验证，短插话及支持者昵称可能有误；未全片人工听校，未测量翻译准确率。节目中关于AI及职业发展的判断为主持人观点，内容以官方音频为准。支持者昵称中的健康说法及节目里的药物笑话仅为原话或调侃，不是医疗建议。 原节目第542期，官方发布日期2026-12-21，非录制日期；本feed编号EP86。中文38:31，15章。官方来源：https://softskills.audio/2026/12/21/episode-542-i-miss-cat-herding-and-what-do-i-do-at-my-dying-company/</description>
+      <enclosure url="https://github.com/huahuahu/podcast-lab/releases/download/v0.87.0-sse-542/podcast_zh.mp3" length="36980401" type="audio/mpeg"/>
+      <itunes:image href="https://huahuahu.github.io/podcast-lab/assets/covers/sse-542.png"/>
+      <podcast:chapters url="https://huahuahu.github.io/podcast-lab/assets/chapters/sse-542.json" type="application/json+chapters"/>
+      <category>Technology</category>
+      <itunes:author>Dave Smith × Jamison Dance · 非官方AI中文配音</itunes:author>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>38:31</itunes:duration>
+    </item>
 
     <item>
       <title>EP85 · Soft Skills Engineering #541 · 育儿假归来撞上AI疯狂；只监控机器人还能如何成长 · 完整中文双人版</title>
